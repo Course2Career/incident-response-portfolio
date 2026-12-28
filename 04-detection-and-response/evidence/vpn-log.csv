@@ -1,0 +1,4 @@
+time_utc,user,source_ip,assigned_ip,event,detail
+2027-03-27 01:21:30,j.wilson,203.0.113.45,10.30.0.14,Connect,Authenticated with username and password (MFA not enabled on VPN)
+2027-03-27 03:05:51,j.wilson,203.0.113.45,10.30.0.14,Disconnect,Session length 01:44:21. Sent 1.2 GB. Received 21 MB
+2027-03-27 08:02:44,t.reid,81.2.69.142,10.30.0.22,Connect,Authenticated with username and password (MFA not enabled on VPN)

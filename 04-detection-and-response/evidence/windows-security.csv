@@ -1,0 +1,9 @@
+time_utc,host,event_id,account,source_ip,detail
+2027-03-27 01:24:10,HBL-SRV-TMS,4625,j.wilson,10.30.0.14,Logon failure. Logon type 10 (RDP). Reason: user not allowed to log on to this computer
+2027-03-27 01:26:47,HBL-SRV-TMS,4624,svc_tms,10.30.0.14,Successful logon. Logon type 10 (RDP)
+2027-03-27 01:31:02,HBL-SRV-TMS,4720,svc_tms,10.30.0.14,A user account was created: support_adm
+2027-03-27 01:31:15,HBL-SRV-TMS,4732,svc_tms,10.30.0.14,A member was added to a security-enabled local group. Member: support_adm. Group: Administrators
+2027-03-27 01:33:40,HBL-SRV-TMS,4698,support_adm,10.30.0.14,A scheduled task was created: \Microsoft\Windows\Maintenance\Updater
+2027-03-27 02:58:09,HBL-SRV-TMS,4663,support_adm,10.30.0.14,An attempt was made to access an object: D:\TMS\Exports\customers_full.csv (ReadData)
+2027-03-27 03:04:12,HBL-SRV-TMS,1102,support_adm,10.30.0.14,The audit log was cleared
+2027-03-27 07:15:00,HBL-SRV-TMS,4624,svc_backup,10.20.10.50,Successful logon. Logon type 3 (network)

@@ -1,0 +1,15 @@
+time_utc,user,source_ip,country,app,result,mfa_result,detail
+2027-03-27 01:12:04,a.khan@harbourside.example,203.0.113.45,NL,Office 365,Failure,,Invalid password
+2027-03-27 01:12:05,t.reid@harbourside.example,203.0.113.45,NL,Office 365,Failure,,Invalid password
+2027-03-27 01:12:05,h.shaw@harbourside.example,203.0.113.45,NL,Office 365,Failure,,Invalid password
+2027-03-27 01:12:06,j.wilson@harbourside.example,203.0.113.45,NL,Office 365,Success,Push sent,Password correct. MFA required
+2027-03-27 01:12:06,l.grant@harbourside.example,203.0.113.45,NL,Office 365,Failure,,Invalid password
+2027-03-27 01:12:07,s.byrne@harbourside.example,203.0.113.45,NL,Office 365,Failure,,Invalid password
+2027-03-27 01:12:08,m.ellis@harbourside.example,203.0.113.45,NL,Office 365,Failure,,Invalid password
+2027-03-27 01:13:40,j.wilson@harbourside.example,203.0.113.45,NL,Office 365,Failure,Push denied,User denied MFA
+2027-03-27 01:14:02,j.wilson@harbourside.example,203.0.113.45,NL,Office 365,Failure,Push denied,User denied MFA
+2027-03-27 01:14:31,j.wilson@harbourside.example,203.0.113.45,NL,Office 365,Failure,No response,MFA timed out
+2027-03-27 01:15:10,j.wilson@harbourside.example,203.0.113.45,NL,Office 365,Failure,Push denied,User denied MFA
+2027-03-27 01:15:55,j.wilson@harbourside.example,203.0.113.45,NL,Office 365,Failure,No response,MFA timed out
+2027-03-27 01:16:42,j.wilson@harbourside.example,203.0.113.45,NL,Office 365,Success,Push approved,MFA satisfied
+2027-03-27 07:58:13,p.nair@harbourside.example,81.2.69.142,GB,Office 365,Success,Push approved,MFA satisfied
