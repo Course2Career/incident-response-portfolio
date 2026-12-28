@@ -1,0 +1,7 @@
+system,business_function,rto_hours,rpo_hours,notes
+Transport management system (TMS),Dispatching lorries from all depots,4,1,No lorries leave without it. Cost of downtime about £18000 an hour
+Customer portal,Customers book and track deliveries,8,4,Customers can phone in bookings as a workaround for one day
+Domain controller,Sign-in for all staff and services,2,24,Everything else depends on it
+File server hbl-fs01,Shared documents including Finance,24,4,
+Payroll upload,Monthly pay file to the payroll provider,72,24,Payroll runs on the 25th
+Microsoft 365,Email and Teams,8,0,Run by Microsoft. Harbourside does not back it up separately
