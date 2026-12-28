@@ -1,0 +1,20 @@
+# Complete this rule. Replace every value marked TODO.
+title: TODO
+id: c2c-hbl-0004
+status: experimental
+description: TODO
+author: TODO
+date: 2027/03/27
+logsource:
+  product: windows
+  service: TODO
+detection:
+  selection:
+    EventID: TODO
+  condition: selection
+falsepositives:
+  - TODO
+level: TODO
+tags:
+  - attack.defense_evasion
+  - TODO

@@ -1,0 +1,25 @@
+# Example Sigma rule. Use this as a pattern for your own rules.
+title: Remote desktop logon from outside the company network
+id: c2c-hbl-0001
+status: experimental
+description: Detects a successful remote desktop logon to a server from an address that is not on the internal network or the VPN pool.
+author: Course2Career example
+date: 2027/03/27
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    EventID: 4624
+    LogonType: 10
+  internal_networks:
+    IpAddress|cidr:
+      - '10.20.0.0/16'
+      - '10.30.0.0/24'
+  condition: selection and not internal_networks
+falsepositives:
+  - An IT engineer connecting from a new VPN range that has not been added to the list
+level: high
+tags:
+  - attack.lateral_movement
+  - attack.t1021.001
