@@ -1,0 +1,5 @@
+id,risk,likelihood_1_to_5,impact_1_to_5,score,treatment,owner,review_date
+R1,Phishing leads to malware on a staff PC,3,3,9,Mitigate: email filtering and annual training,Head of IT,2027-06-30
+R2,Ransomware stops the transport management system,2,5,10,Mitigate: nightly backups,Head of IT,2027-06-30
+R3,Customer personal data is stolen,2,4,8,Accept,Data Protection Officer,2027-06-30
+R4,A key supplier fails,2,3,6,Transfer: supplier contracts,Finance Director,2027-09-30
