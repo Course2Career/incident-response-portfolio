@@ -1,0 +1,15 @@
+time,source_ip,user,method,url,status,bytes,user_agent
+08:41:03,10.20.4.37,lewis.grant,GET,https://outlook.office.com/mail/,200,18234,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/122
+08:44:51,10.20.4.37,lewis.grant,GET,https://www.westcountry-fuel.example/,200,52110,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/122
+09:12:37,10.20.4.37,lewis.grant,GET,https://westcountry-fuel.invoice-docs.example/view?id=88213,200,4410,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/122
+09:12:39,10.20.4.37,lewis.grant,GET,https://westcountry-fuel.invoice-docs.example/download/Invoice_WF-88213.zip,200,61822,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/122
+09:14:02,10.20.4.37,lewis.grant,GET,http://cdn-update-check.example/a/stage2.ps1,200,9120,Mozilla/5.0 (Windows NT; Windows NT 10.0; en-GB) WindowsPowerShell/5.1
+09:14:05,10.20.4.37,lewis.grant,POST,https://203.0.113.77/gate.php,200,312,Mozilla/5.0 (Windows NT; Windows NT 10.0; en-GB) WindowsPowerShell/5.1
+09:15:05,10.20.4.37,lewis.grant,POST,https://203.0.113.77/gate.php,200,298,Mozilla/5.0 (Windows NT; Windows NT 10.0; en-GB) WindowsPowerShell/5.1
+09:16:05,10.20.4.37,lewis.grant,POST,https://203.0.113.77/gate.php,200,301,Mozilla/5.0 (Windows NT; Windows NT 10.0; en-GB) WindowsPowerShell/5.1
+09:17:05,10.20.4.37,lewis.grant,POST,https://203.0.113.77/gate.php,200,4980,Mozilla/5.0 (Windows NT; Windows NT 10.0; en-GB) WindowsPowerShell/5.1
+09:18:05,10.20.4.37,lewis.grant,POST,https://203.0.113.77/gate.php,200,305,Mozilla/5.0 (Windows NT; Windows NT 10.0; en-GB) WindowsPowerShell/5.1
+09:19:05,10.20.4.37,lewis.grant,POST,https://203.0.113.77/gate.php,200,290,Mozilla/5.0 (Windows NT; Windows NT 10.0; en-GB) WindowsPowerShell/5.1
+09:20:44,10.20.4.37,lewis.grant,GET,https://www.bbc.co.uk/news,200,88123,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/122
+09:31:12,10.20.4.37,lewis.grant,PUT,https://files.transfer-share.example/upload/hbl-acc-07.zip,200,48211904,Mozilla/5.0 (Windows NT; Windows NT 10.0; en-GB) WindowsPowerShell/5.1
+11:21:05,10.20.4.37,lewis.grant,POST,https://203.0.113.77/gate.php,200,297,Mozilla/5.0 (Windows NT; Windows NT 10.0; en-GB) WindowsPowerShell/5.1

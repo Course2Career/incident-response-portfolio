@@ -1,0 +1,34 @@
+Return-Path: <billing@harbourside-freight-invoices.example>
+Received: from mail.harbourside-freight-invoices.example (198.51.100.88)
+        by mx1.harbourside.example with ESMTP id 7Q2LKa; Tue, 09 Mar 2027 08:52:14 +0000
+Authentication-Results: mx1.harbourside.example;
+        spf=fail (sender IP 198.51.100.88 is not permitted by domain of westcountry-fuel.example) smtp.mailfrom=westcountry-fuel.example;
+        dkim=none (message not signed);
+        dmarc=fail action=none header.from=westcountry-fuel.example
+From: "Westcountry Fuel Accounts" <accounts@westcountry-fuel.example>
+Reply-To: <westcountry.fuel.payments@freemail.example>
+To: lewis.grant@harbourside.example
+Subject: URGENT: Overdue invoice WF-88213 - supply will be suspended today
+Date: Tue, 09 Mar 2027 08:51:58 +0000
+X-Mailer: PHPMailer 6.1.4
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="==b7f1"
+
+--==b7f1
+Content-Type: text/html; charset=utf-8
+
+<p>Dear Customer,</p>
+<p>Our records show invoice WF-88213 for £14,862.40 is now 30 days overdue.
+Fuel supply to your depots will be <b>suspended at 17:00 today</b> unless payment is confirmed.</p>
+<p>Please review the invoice attached or view it online:
+<a href="https://westcountry-fuel.invoice-docs.example/view?id=88213">View invoice WF-88213</a></p>
+<p>Kind regards,<br>Accounts Team<br>Westcountry Fuel Ltd</p>
+
+--==b7f1
+Content-Type: application/zip; name="Invoice_WF-88213.zip"
+Content-Disposition: attachment; filename="Invoice_WF-88213.zip"
+Content-Transfer-Encoding: base64
+X-Attachment-Contents: Invoice_WF-88213.pdf.js (SHA-256 4f9c1e7a2b6d83e05a1c9f4b7d2e6a8c3f1b09d7e5a4c2b8f6e1d3a7c9b5e2f0)
+
+UEsDBBQAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAA... (truncated)
+--==b7f1--
