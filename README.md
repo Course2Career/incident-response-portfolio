@@ -23,4 +23,6 @@ This repository is my incident response portfolio. It contains five projects tha
 
 Harbourside Logistics Ltd and everyone in these files are fictional. Domain names end in `.example` and IP addresses use the ranges set aside for documentation, so nothing here points at a real system. Do not add real company data, real passwords or real personal information to this repository.
 
-Scenario materials created by Course2Career (Course Correct Ltd) for the CompTIA Security+ (SY0-801) course. You may keep and share your completed copy as part of your own portfolio.
+## Copyright
+
+© 2026 Course Correct Ltd (Course2Career). All rights reserved. Scenario materials created by Course2Career for enrolled students. You may keep your own completed copy and make it public as part of your personal portfolio, with this notice left in place. You may not republish the materials or use them in any other course or product. See [LICENSE](LICENSE).
